@@ -9,7 +9,7 @@
 [![AWS CDK](https://img.shields.io/badge/IaC-AWS%20CDK%20v2-CC292B.svg?style=flat&logo=amazonaws&logoColor=white)](https://aws.amazon.com/cdk/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat)](LICENSE)
 
-> **AI-powered industrial CCTV hazard detection, autonomous emergency reasoning, and multi-channel incident response — from the physical edge to AWS.**
+> **AI-powered industrial CCTV hazard detection, autonomous emergency reasoning, and multi-channel incident response from the physical edge to AWS.**
 
 HazardWatch-AI is an edge-to-cloud industrial safety intelligence platform that combines real-time computer vision with **Amazon Bedrock AgentCore**, **Model Context Protocol (MCP)** tools, and serverless AWS services.
 
@@ -103,7 +103,7 @@ The edge gateway can run multiple specialized YOLOv11 models with staggered infe
 
 ### Last-Gasp Camera Resilience
 
-A rolling **15-second circular frame buffer** is maintained locally at the edge. If a camera stream is abruptly terminated — potentially indicating cable damage, an explosion, power loss or catastrophic equipment failure — the gateway can preserve and upload the most recent intact frame to Amazon S3.
+A rolling **15-second circular frame buffer** is maintained locally at the edge. If a camera stream is abruptly terminated — potentially indicating cable damage, an explosion, power loss or catastrophic equipment failure the gateway can preserve and upload the most recent intact frame to Amazon S3.
 
 This allows the cloud agent to reason about an incident even when the live CCTV stream is no longer available.
 
