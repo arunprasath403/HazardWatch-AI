@@ -1,4 +1,4 @@
-# 🛡️ HazardWatch-AI
+# HazardWatch-AI
 
 **Autonomous Edge Vision & Bedrock AgentCore Safety Orchestration Network**
 
@@ -17,7 +17,7 @@ The system is designed for environments where a conventional alerting pipeline i
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ![HazardWatch-AI AWS Serverless Architecture](architecture.png)
 
@@ -90,9 +90,9 @@ Industrial CCTV / RTSP Streams
 
 ---
 
-## ⚡ Key Capabilities
+## Key Capabilities
 
-### 🔥 Multi-Model Edge Vision
+### Multi-Model Edge Vision
 
 The edge gateway can run multiple specialized YOLOv11 models with staggered inference frequencies to balance accuracy and compute cost:
 
@@ -101,13 +101,13 @@ The edge gateway can run multiple specialized YOLOv11 models with staggered infe
 - **Machinery Model** — forklifts, trucks, machinery and restricted-perimeter activity.
 - **Health Monitoring** — watchdogs, heartbeat checks and camera stream validation.
 
-### 🎥 Last-Gasp Camera Resilience
+### Last-Gasp Camera Resilience
 
 A rolling **15-second circular frame buffer** is maintained locally at the edge. If a camera stream is abruptly terminated — potentially indicating cable damage, an explosion, power loss or catastrophic equipment failure — the gateway can preserve and upload the most recent intact frame to Amazon S3.
 
 This allows the cloud agent to reason about an incident even when the live CCTV stream is no longer available.
 
-### 🧠 Agentic Safety Reasoning
+### Agentic Safety Reasoning
 
 Amazon Bedrock AgentCore provides the orchestration layer for incident evaluation. The reasoning workflow evaluates structured telemetry and operational policy before deciding whether the event should become a warning or an emergency evacuation.
 
@@ -120,7 +120,7 @@ The agent can:
 5. Dispatch notifications.
 6. Record the incident and response state.
 
-### 🔌 MCP-Based Emergency Tooling
+### MCP-Based Emergency Tooling
 
 The MCP tool layer provides a standardized interface between the reasoning agent and operational AWS capabilities.
 
@@ -131,7 +131,7 @@ The MCP tool layer provides a standardized interface between the reasoning agent
 | `send_worker_warning` | Dispatch targeted L1 safety warnings | Amazon SNS |
 | `log_incident_ledger` | Persist incident and audit state | Amazon DynamoDB |
 
-### 📴 Deterministic Fallback Triage
+### Deterministic Fallback Triage
 
 Safety workflows should not depend exclusively on a probabilistic model. HazardWatch-AI therefore supports deterministic fallback paths for critical incident types, including abrupt stream termination and high-confidence emergency detections.
 
@@ -139,7 +139,7 @@ This enables the platform to continue executing predefined emergency procedures 
 
 ---
 
-## 🚨 Severity Decision Matrix
+## Severity Decision Matrix
 
 | Severity | Event Type | Example Trigger | Automated Response |
 |---|---|---|---|
@@ -151,7 +151,7 @@ This enables the platform to continue executing predefined emergency procedures 
 
 ---
 
-## ☁️ AWS Serverless Architecture
+## AWS Serverless Architecture
 
 HazardWatch-AI is designed around managed and serverless AWS services to minimize infrastructure operations and support event-driven scaling.
 
@@ -178,7 +178,7 @@ HazardWatch-AI is designed around managed and serverless AWS services to minimiz
 
 ---
 
-## 🔐 Security Design
+## Security Design
 
 Security is treated as a first-class component of the architecture.
 
@@ -194,7 +194,7 @@ Security is treated as a first-class component of the architecture.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 HazardWatch-AI/
@@ -234,7 +234,7 @@ HazardWatch-AI/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 
@@ -302,7 +302,7 @@ Model checkpoints should remain outside Git unless your licensing and repository
 
 ---
 
-## 💻 Running the System
+## Running the System
 
 ### Interactive Controller
 
@@ -330,7 +330,7 @@ uv run python tests/test_sns.py
 
 ---
 
-## ☁️ AWS CDK Deployment
+## AWS CDK Deployment
 
 The infrastructure layer provisions the serverless AWS components required by the application.
 
@@ -358,7 +358,7 @@ After deployment, update the application configuration with the generated resour
 
 ---
 
-## 🧪 Testing Strategy
+## Testing Strategy
 
 HazardWatch-AI supports testing at multiple levels:
 
@@ -397,7 +397,7 @@ Validate:
 
 ---
 
-## 📊 Observability & Operations
+## Observability & Operations
 
 Operational visibility is provided through AWS-native observability services:
 
@@ -419,7 +419,7 @@ A production deployment should additionally define alert thresholds for:
 
 ---
 
-## 💰 Cost Optimization
+## Cost Optimization
 
 The architecture is intentionally serverless and event-driven.
 
@@ -437,7 +437,7 @@ Key cost controls include:
 
 ---
 
-## 🔄 End-to-End Incident Lifecycle
+## End-to-End Incident Lifecycle
 
 ```text
 1. DETECT ON EDGE
@@ -463,7 +463,7 @@ Key cost controls include:
 
 ---
 
-## 🧩 Design Principles
+## Design Principles
 
 ### Edge First
 
@@ -487,7 +487,7 @@ Every high-severity incident should have an observable lifecycle from detection 
 
 ---
 
-## 🛣️ Roadmap
+## Future Roadmap
 
 - [ ] Multi-camera fleet management.
 - [ ] Multi-site / multi-plant deployment model.
@@ -502,7 +502,7 @@ Every high-severity incident should have an observable lifecycle from detection 
 
 ---
 
-## ⚠️ Safety & Production Disclaimer
+## Safety & Production Disclaimer
 
 HazardWatch-AI is an engineering reference architecture and should not be treated as a certified life-safety system without appropriate industrial validation.
 
@@ -519,13 +519,13 @@ Critical evacuation decisions should have appropriately designed human oversight
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 ---
 
-## 👤 Author
+## Author
 
 **Arun Prasath**
 
