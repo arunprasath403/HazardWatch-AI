@@ -1,0 +1,18 @@
+[project]
+name = "hazardwatch-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aws-cdk-lib>=2.266.0",
+    "boto3>=1.43.78",
+    "constructs>=10.8.1",
+    "fastmcp>=3.4.7",
+    "opencv-python>=5.0.0.93",
+    "paho-mqtt>=2.1.0",
+    "python-dotenv>=1.2.3",
+    "pyyaml>=6.0.3",
+    "requests>=2.34.2",
+    "ultralytics>=8.4.126",
+]
